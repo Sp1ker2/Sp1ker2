@@ -1,0 +1,14 @@
+# Пишу системы, которые можно сломать
+
+Go, Python, Vue, Angular. В каждом проекте своя трудная задача и способ проверить, что она решена.
+
+**[Все проекты на одной странице](https://sp1ker2.github.io/)** · **[Открыть «Окно» прямо сейчас](https://sp1ker2.github.io/okno/)**
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/Sp1ker2/okno"><img src="https://sp1ker2.github.io/img/okno.jpg" alt="Окно"></a><br><a href="https://github.com/Sp1ker2/okno"><b>Окно</b></a>. Лучшее время выйти из дома. 12 открытых источников сразу<br><sub>Vue, TypeScript, Web Worker</sub></td><td width="50%" valign="top"><a href="https://github.com/Sp1ker2/kvartal"><img src="https://sp1ker2.github.io/img/kvartal.jpg" alt="Квартал"></a><br><a href="https://github.com/Sp1ker2/kvartal"><b>Квартал</b></a>. Доставка по живому городу: что бы ни сломалось, деньги сходятся<br><sub>Go, Python, Vue, Angular, NATS</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Sp1ker2/doska"><img src="https://sp1ker2.github.io/img/doska.jpg" alt="Доска"></a><br><a href="https://github.com/Sp1ker2/doska"><b>Доска</b></a>. Общая доска, которая работает и без интернета<br><sub>Vue, Go, WebSocket</sub></td><td width="50%" valign="top"><a href="https://github.com/Sp1ker2/arena"><img src="https://sp1ker2.github.io/img/arena.jpg" alt="Арена"></a><br><a href="https://github.com/Sp1ker2/arena"><b>Арена</b></a>. Снежки по сети: сервер не верит игрокам<br><sub>Go, TypeScript, Canvas</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Sp1ker2/birzha"><img src="https://sp1ker2.github.io/img/birzha.jpg" alt="Биржа"></a><br><a href="https://github.com/Sp1ker2/birzha"><b>Биржа</b></a>. Свой движок сделок: «принято» значит «не пропадёт»<br><sub>Go, Angular</sub></td><td width="50%" valign="top"><a href="https://github.com/Sp1ker2/smena"><img src="https://sp1ker2.github.io/img/smena.jpg" alt="Смена"></a><br><a href="https://github.com/Sp1ker2/smena"><b>Смена</b></a>. График дежурств с доказательством качества<br><sub>Python, Angular</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Sp1ker2/polka"><img src="https://sp1ker2.github.io/img/polka.jpg" alt="Полка"></a><br><a href="https://github.com/Sp1ker2/polka"><b>Полка</b></a>. Поиск книги по неточной фразе, написан с нуля<br><sub>Go, Vue</sub></td><td width="50%" valign="top"><a href="https://github.com/Sp1ker2/pulse"><img src="https://sp1ker2.github.io/img/pulse.jpg" alt="Pulse"></a><br><a href="https://github.com/Sp1ker2/pulse"><b>Pulse</b></a>. Мониторинг, который отличает сбой от шума<br><sub>Go, Python, Vue, Angular</sub></td></tr>
+</table>
+
+Каждый проект на каждый коммит проверяется тестами, настоящим браузером и поиском уязвимостей. Остальные запускаются одной командой Docker, она есть в описании.
