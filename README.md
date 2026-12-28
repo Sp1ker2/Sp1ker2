@@ -11,4 +11,4 @@ Go, Python, Vue, Angular. В каждом проекте своя трудная
 <tr><td width="50%" valign="top"><a href="https://github.com/Sp1ker2/polka"><img src="https://sp1ker2.github.io/img/polka.jpg" alt="Полка"></a><br><a href="https://github.com/Sp1ker2/polka"><b>Полка</b></a>. Поиск книги по неточной фразе, написан с нуля<br><sub>Go, Vue</sub></td><td width="50%" valign="top"><a href="https://github.com/Sp1ker2/pulse"><img src="https://sp1ker2.github.io/img/pulse.jpg" alt="Pulse"></a><br><a href="https://github.com/Sp1ker2/pulse"><b>Pulse</b></a>. Мониторинг, который отличает сбой от шума<br><sub>Go, Python, Vue, Angular</sub></td></tr>
 </table>
 
-Каждый проект на каждый коммит проверяется тестами, настоящим браузером и поиском уязвимостей. Остальные запускаются одной командой Docker, она есть в описании.
+Каждый проект на каждый коммит проверяется тестами, настоящим браузером и поиском уязвимостей. «Окно» открывается сразу, остальные запускаются у себя в Docker: команды есть в описании.
