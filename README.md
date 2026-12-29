@@ -12,4 +12,4 @@ Go, Python, Vue, Angular. В каждом проекте своя трудная
 <tr><td width="50%" valign="top"><a href="https://sp1ker2.github.io/#/polka"><img src="https://sp1ker2.github.io/img/polka.jpg" alt="Полка"></a><br><a href="https://sp1ker2.github.io/#/polka"><b>Полка</b></a>. Поиск книги по неточной фразе, написан с нуля<br><sub>Go, Vue · <a href="https://github.com/Sp1ker2/polka">Код</a></sub></td><td width="50%" valign="top"><a href="https://sp1ker2.github.io/#/pulse"><img src="https://sp1ker2.github.io/img/pulse.jpg" alt="Pulse"></a><br><a href="https://sp1ker2.github.io/#/pulse"><b>Pulse</b></a>. Мониторинг, который отличает сбой от шума<br><sub>Go, Python, Vue, Angular · <a href="https://github.com/Sp1ker2/pulse">Код</a></sub></td></tr>
 </table>
 
-Нажмите на картинку, и проект откроется. После каждого изменения его проверяют тесты и настоящий браузер. Остальные проекты скоро откроются так же, а пока запускаются у себя в Docker.
+Нажмите на картинку, и проект откроется. После каждого изменения его проверяют тесты и настоящий браузер.
